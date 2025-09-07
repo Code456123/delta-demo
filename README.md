@@ -1,9 +1,3 @@
-# delta-demo
-This  is a demo of Git &amp; Github class
+Hey Prashant here!!
 
-
-# Teacher
-Shradha Mam 
-
-# Student 
-Prashant Rai
+This is delta demo project.
